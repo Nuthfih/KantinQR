@@ -46,7 +46,9 @@
                     </p>
 
                     <div class="card" style="margin-top: 20px;">
-                        <div class="menu-row">
+                        <div style="font-size: 12px; color: #7a6c60;">Nama pemesan</div>
+                        <strong style="display: block; margin-top: 6px; font-size: 16px;">Alya Mikhailovna</strong>
+                        <div class="menu-row" style="margin-top: 14px;">
                             <strong>Kode pesanan</strong>
                             <span class="tag-mini">#KQ-2481</span>
                         </div>

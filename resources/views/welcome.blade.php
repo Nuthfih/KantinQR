@@ -46,6 +46,10 @@
                         Sistem pemesanan berbasis QR untuk kantin kampus: pelanggan scan QR meja, pilih menu
                         favorit, bayar, lalu pantau status pesanan real-time.
                     </p>
+                    <div class="card" style="margin-top: 18px;">
+                        <div style="font-size: 12px; color: #7a6c60;">Nama pemesan</div>
+                        <strong style="display: block; margin-top: 6px; font-size: 16px;">Alya Pratama</strong>
+                    </div>
                     <div class="hero-actions">
                         <button class="cta" type="button">Mulai dari QR</button>
                         <button class="ghost" type="button">Lihat keranjang</button>
